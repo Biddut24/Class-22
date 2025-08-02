@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reviews</title>
+    <style>
+      body {
+        background-color: gold;
+        margin: 50px;
+      }
+
+      .reviews {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+      }
+      .review {
+        border: 2px solid plum;
+        border-top-right-radius: 50px;
+        padding: 20px;
+      }
+
+      textarea{
+        padding: 10px;
+        margin-top: 30px;
+      }
+
+      button{
+        padding: 15px 30px;
+        margin: 10px;
+        background-color: aquamarine;
+        border-radius: 15px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+
+    <h3>What Our client says about us</h3>
+
+      <div id="reviews" class="reviews">
+      <div class="review">
+        <h4>this reviews -1</h4>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid,
+          blanditiis nemo dolore laudantium possimus exercitationem voluptate
+          saepe, veniam atque magni quae cum recusandae delectus eius ipsam
+          asperiores iure natus obcaecati?
+        </p>
+      </div>
+      <div class="review">
+        <h4>this reviews -2</h4>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid,
+          blanditiis nemo dolore laudantium possimus exercitationem voluptate
+          saepe, veniam atque magni quae cum recusandae delectus eius ipsam
+          asperiores iure natus obcaecati?
+        </p>
+      </div>
+      <div class="review">
+        <h4>this reviews -3</h4>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid,
+          blanditiis nemo dolore laudantium possimus exercitationem voluptate
+          saepe, veniam atque magni quae cum recusandae delectus eius ipsam
+          asperiores iure natus obcaecati?
+        </p>
+      </div>
+    </div>
+
+    <div>
+      <textarea name="" id="input field" rows="10" cols="80" placeholder="write you review here"></textarea> <br>
+      <button id="add-review">Add Review</button>
+    </div>
+
+    <script src="./js/comment.js"></script>
+  </body>
+</html>
